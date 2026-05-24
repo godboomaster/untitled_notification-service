@@ -38,7 +38,7 @@ def run_worker():
             if notification:
                 process_notification(notification)
             else:
-                time.sleep(2) # Ждем появления новых задач
+                time.sleep(2)
 
 if __name__ == "__main__":
     run_worker()

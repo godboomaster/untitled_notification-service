@@ -18,4 +18,4 @@ def test_worker_skips_non_pending(db_session):
 
     process_notification(n)
     db.session.refresh(n)
-    assert n.status == "sent" # Не должен был измениться
+    assert n.status == "sent"

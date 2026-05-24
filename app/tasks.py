@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 
 @celery.task(bind=True, max_retries=3, default_retry_delay=60)
 def send_notification_task(self, notification_id):
-    """Имитация отправки уведомления."""
+    # Имитация отправки уведомления.
     logger.info("Worker processing notification_id=%s", notification_id)
 
     notification = db.session.get(Notification, notification_id)
